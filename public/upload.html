@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Upload - MediaVault</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>MediaVault</h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+        </div>
+    </nav>
+
+    <main class="form-container">
+        <h1>Upload Media</h1>
+
+        <form id="uploadForm">
+            <label>Title</label>
+            <input type="text" id="titleInput" placeholder="Enter media title">
+
+            <label>Description</label>
+            <textarea id="descriptionInput" placeholder="Enter description"></textarea>
+
+            <label>Choose image or video</label>
+            <input type="file" id="mediaInput" accept="image/*,video/*">
+
+            <button type="submit">Upload</button>
+        </form>
+
+        <p id="message" class="message"></p>
+    </main>
+
+    <script src="upload.js"></script>
+</body>
+</html>

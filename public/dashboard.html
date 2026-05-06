@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - MediaVault</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>MediaVault</h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="upload.html">Upload</a>
+            <button id="logoutButton" class="small-button">Logout</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="dashboard-header">
+            <h1>Dashboard</h1>
+            <p id="welcomeText">Loading user...</p>
+        </section>
+
+        <p id="message" class="message"></p>
+
+        <section>
+            <h2>My Uploads</h2>
+
+            <div id="myMediaGrid" class="media-grid">
+                <!-- User media will load here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

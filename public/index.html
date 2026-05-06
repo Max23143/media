@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediaVault</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>MediaVault</h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="upload.html">Upload</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Upload and Share Images & Videos</h1>
+            <p>A modern full-stack media platform built with Node, Express, MongoDB, Cloudinary, and JavaScript.</p>
+        </section>
+
+        <section class="filters">
+            <input type="text" id="searchInput" placeholder="Search by title">
+
+            <select id="typeFilter">
+                <option value="">All</option>
+                <option value="image">Images</option>
+                <option value="video">Videos</option>
+            </select>
+
+            <button id="searchButton">Search</button>
+        </section>
+
+        <p id="message" class="message"></p>
+
+        <section>
+            <h2>Public Media Gallery</h2>
+
+            <div id="mediaGrid" class="media-grid">
+                <!-- Media will load here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

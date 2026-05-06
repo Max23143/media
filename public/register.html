@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register - MediaVault</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>MediaVault</h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+        </div>
+    </nav>
+
+    <main class="form-container">
+        <h1>Create Account</h1>
+
+        <form id="registerForm">
+            <label>Name</label>
+            <input type="text" id="registerName" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" id="registerEmail" placeholder="Enter your email">
+
+            <label>Password</label>
+            <input type="password" id="registerPassword" placeholder="Enter your password">
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p id="message" class="message"></p>
+
+        <p>
+            Already have an account?
+            <a href="login.html">Login here</a>
+        </p>
+    </main>
+
+    <script src="auth.js"></script>
+</body>
+</html>
